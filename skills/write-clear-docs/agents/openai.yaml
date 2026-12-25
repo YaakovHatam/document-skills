@@ -1,0 +1,4 @@
+interface:
+  display_name: "Write Clear Docs"
+  short_description: "Write a concise brief and a separate evidence report"
+  default_prompt: "Use $write-clear-docs to turn these benchmark results into a brief and a detailed report."
