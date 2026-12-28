@@ -7,6 +7,16 @@ description: Write or rewrite concise, natural decision documents with a separat
 
 For benchmark and comparison reports, read [the benchmark guide](references/benchmark.md) before drafting.
 
+## Collect material one item at a time
+
+For a new document, use the goal already stated in the conversation. If it is missing, ask only for the main goal and wait. Keep any material already provided.
+
+Once the goal is clear, invite one document or one free-form prompt in the user's language and wait. For example, “אפשר לשלוח את המסמך הראשון או לכתוב כאן הודעה אחת עם החומר הראשון.”
+
+After each contribution, including material sent with the goal, keep track of its source and briefly acknowledge it. Ask only “יש עוד חומר או שסיימנו?” and wait. If the user says yes without sending anything, invite one more document or prompt. If they send the next item directly, accept it and repeat the check. If a file is unreadable, ask for a readable copy or pasted text before counting it as received.
+
+Defer analysis, follow-up questions and drafting until the user indicates they are done or explicitly asks to proceed. If the final item includes that signal, include it and proceed immediately. Never infer completion from silence.
+
 ## Decide what belongs
 
 Identify the reader, the question they need answered and any stated priorities. Infer these from context where possible. Ask one focused question only if missing information prevents a useful answer. If the evidence supports several choices, describe the tradeoff.

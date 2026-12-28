@@ -1,0 +1,4 @@
+interface:
+  display_name: "Prepare a Presentation"
+  short_description: "Plan, write and review audience-focused presentations"
+  default_prompt: "Use $prepare-presentation to turn these notes into a ten-minute leadership presentation with speaker notes."
